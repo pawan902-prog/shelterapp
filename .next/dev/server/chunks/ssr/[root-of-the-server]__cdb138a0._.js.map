@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///Users/apple/Desktop/NextjsShelter/shelterapp/app/work-orders/page.tsx"],"sourcesContent":["export default function WorkOrdersPage() {\n    return (\n        <div>\n            <h1 className=\"text-3xl font-bold text-gray-900 dark:text-white mb-6\">Work Orders</h1>\n            <p className=\"text-gray-600 dark:text-gray-400\">Work orders page coming soon...</p>\n        </div>\n    );\n}\n\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBACI,8OAAC;;0BACG,8OAAC;gBAAG,WAAU;0BAAwD;;;;;;0BACtE,8OAAC;gBAAE,WAAU;0BAAmC;;;;;;;;;;;;AAG5D"}}]
-}
