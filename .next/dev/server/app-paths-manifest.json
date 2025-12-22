@@ -1,0 +1,12 @@
+{
+  "/announcements/page": "app/announcements/page.js",
+  "/clients/page": "app/clients/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/login/page": "app/login/page.js",
+  "/machines/page": "app/machines/page.js",
+  "/meals-roster/page": "app/meals-roster/page.js",
+  "/page": "app/page.js",
+  "/shelters/page": "app/shelters/page.js",
+  "/stock-management/page": "app/stock-management/page.js",
+  "/work-orders/page": "app/work-orders/page.js"
+}
